@@ -1,0 +1,388 @@
+{
+  "profile": {
+    "name": "Rajat Mandloi",
+    "email": "rajatmandloi59@gmail.com",
+    "github": "https://github.com/RajatMandloi3",
+    "linkedin": "https://www.linkedin.com/in/rajat-mandloi-5956bb262",
+    "resume": "/resumes/original.pdf"
+  },
+  "roles": [
+    {
+      "id": "fullstack",
+      "title": "Senior Full Stack Developer",
+      "summary": "Developing scalable, secure and high-performance end-to-end applications with expertise in frontend development, backend services, database management, cloud technologies and third-party integrations.",
+      "skills": [
+        "React.js",
+        "Next.js",
+        "Node.js",
+        "JavaScript (ES6+)",
+        "TypeScript",
+        "Express.js",
+        "MERN Stack",
+        "PostgreSQL",
+        "Redis",
+        "Redux",
+        "Redux Thunk",
+        "Context API",
+        "RESTful APIs",
+        "Socket.IO",
+        "Microservices Architecture",
+        "AWS",
+        "Docker",
+        "CI/CD",
+        "Git",
+        "JWT",
+        "OAuth 2.0",
+        "Payment Gateway Integration",
+        "Performance Optimization",
+        "Third-Party API Integration",
+        "B2B & B2C Solutions",
+        "Artificial Intelligence (AI)",
+        "Model Context Protocol (MCP)"
+      ],
+      "projects": [0, 1, 2]
+    },
+    {
+      "id": "frontend",
+      "title": "Frontend Developer",
+      "summary": "Building responsive, interactive and high-performance web applications using modern JavaScript frameworks, reusable component architectures and efficient state management.",
+      "skills": [
+        "React.js",
+        "Next.js",
+        "TypeScript",
+        "JavaScript (ES6+)",
+        "HTML5",
+        "CSS3",
+        "Redux",
+        "Redux Thunk",
+        "React Hooks",
+        "Context API",
+        "State Management",
+        "Component-Based Architecture",
+        "Reusable UI Components",
+        "Responsive Web Design",
+        "Client-Side Routing",
+        "DOM Manipulation",
+        "Interactive UI Development",
+        "Web Animations",
+        "REST API Integration",
+        "Socket.IO",
+        "Real-Time Applications",
+        "Authentication Integration",
+        "Frontend Performance Optimization",
+        "Git"
+      ],
+      "projects": [1, 0, 3]
+    },
+    {
+      "id": "backend",
+      "title": "Backend Developer",
+      "summary": "Engineering scalable backend services, microservices, secure authentication systems, real-time applications and payment processing workflows with a focus on performance and reliability.",
+      "skills": [
+        "Node.js",
+        "Express.js",
+        "JavaScript (ES6+)",
+        "TypeScript",
+        "PostgreSQL",
+        "Redis",
+        "RESTful APIs",
+        "API Development",
+        "Microservices Architecture",
+        "Socket.IO",
+        "Real-Time Communication",
+        "JWT",
+        "OAuth 2.0",
+        "Multi-Factor Authentication (MFA)",
+        "Single Sign-On (SSO)",
+        "Social Login",
+        "Authentication & Authorization",
+        "Payment Gateway Integration",
+        "Crypto Payment Integration",
+        "Third-Party API Integration",
+        "Database Management",
+        "API Performance Optimization",
+        "Transaction Workflows",
+        "AWS",
+        "Docker",
+        "CI/CD",
+        "Git",
+        "Model Context Protocol (MCP)"
+      ],
+      "projects": [2, 0, 1]
+    },
+    {
+      "id": "igaming",
+      "title": "iGaming Software Engineer",
+      "summary": "Developing scalable B2B and B2C gaming solutions, provably fair games, casino and sportsbook integrations, cryptocurrency payment workflows and engaging player experiences.",
+      "skills": [
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "TypeScript",
+        "JavaScript",
+        "PostgreSQL",
+        "Redis",
+        "RESTful APIs",
+        "Socket.IO",
+        "iGaming Development",
+        "Provably Fair Games",
+        "Casino Integration",
+        "Sportsbook Integration",
+        "Slot Games",
+        "Game Logic",
+        "Interactive Gameplay",
+        "Leaderboard Systems",
+        "Player Ranking Systems",
+        "Bonus & Rewards",
+        "Gamification",
+        "Crypto-Futures-Based Incentives",
+        "B2B & B2C Solutions",
+        "Third-Party Game Integration",
+        "Crypto Payment Integration",
+        "MoonPay",
+        "Fireblocks",
+        "Wallet Integration",
+        "Transaction Workflows",
+        "Secure Authentication",
+        "Performance Optimization",
+        "Docker"
+      ],
+      "projects": [0, 1]
+    },
+    {
+      "id": "ecommerce",
+      "title": "eCommerce Software Engineer",
+      "summary": "Developing scalable eCommerce solutions with experience in product catalogue management, checkout microservices, payment processing, RESTful APIs and backend service optimization.",
+      "skills": [
+        "Node.js",
+        "Express.js",
+        "React.js",
+        "JavaScript",
+        "PostgreSQL",
+        "RESTful APIs",
+        "Microservices Architecture",
+        "eCommerce Development",
+        "Product Catalogue Management",
+        "Checkout Microservices",
+        "Product Listing Systems",
+        "Payment Processing",
+        "Payment Gateway Integration",
+        "Database Management",
+        "API Integration",
+        "API Performance Optimization",
+        "Backend Service Development",
+        "Scalable Application Development",
+        "Cross-Functional Collaboration"
+      ],
+      "projects": [2]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Clutch",
+      "category": "Crypto gaming & betting",
+      "duration": "455 days",
+      "url": "https://www.clutch.app/en",
+      "points": [
+        "Developed scalable React and TypeScript interfaces and Node.js REST APIs.",
+        "Integrated MoonPay and Fireblocks for crypto payment and wallet workflows.",
+        "Developed and integrated 6+ provably fair games and third-party gaming integrations.",
+        "Implemented 5+ authentication mechanisms including JWT, OAuth 2.0, MFA, SSO and social login.",
+        "Contributed to player rankings, rewards, bonuses and B2B/B2C solutions."
+      ]
+    },
+    {
+      "name": "Darpha Studios",
+      "category": "Casino game development",
+      "duration": "151 days",
+      "url": "https://darphastudios.com/games",
+      "points": [
+        "Developed responsive gaming interfaces and reusable React components.",
+        "Implemented game logic, interactive gameplay and casino integrations.",
+        "Built Node.js and Express REST APIs and worked on database and transaction workflows.",
+        "Optimized application performance and collaborated with teams."
+      ]
+    },
+    {
+      "name": "Trafilea",
+      "category": "eCommerce microservices",
+      "duration": "242 days",
+      "points": [
+        "Developed product catalogue functionality for product information and listings.",
+        "Built Node.js and Express backend services using microservices architecture.",
+        "Developed checkout microservices for payment workflows.",
+        "Implemented REST APIs and worked on database operations and API optimization."
+      ]
+    },
+    {
+      "name": "Auction Management System",
+      "category": "Internship project",
+      "points": [
+        "Built a Next.js application with item listings, bidding functionality and responsive UI.",
+        "Practiced component-based architecture and client-side routing."
+      ]
+    }
+  ],
+  "skillCategories": [
+    {
+      "id": "frontend",
+      "title": "Frontend Engineering",
+      "icon": "Monitor",
+      "skills": [
+        "React.js",
+        "Next.js",
+        "JavaScript (ES6+)",
+        "TypeScript",
+        "HTML5",
+        "CSS3",
+        "Redux",
+        "Redux Thunk",
+        "Context API",
+        "React Hooks",
+        "Responsive Web Design",
+        "Component-Based Architecture",
+        "Reusable UI Components",
+        "Client-Side Routing",
+        "DOM Manipulation",
+        "Web Animations",
+        "State Management",
+        "REST API Integration",
+        "Frontend Performance Optimization"
+      ]
+    },
+    {
+      "id": "backend",
+      "title": "Backend Engineering",
+      "icon": "Server",
+      "skills": [
+        "Node.js",
+        "Express.js",
+        "RESTful APIs",
+        "Microservices Architecture",
+        "Socket.IO",
+        "Real-Time Communication",
+        "Third-Party API Integration",
+        "API Development"
+      ]
+    },
+    {
+      "id": "database",
+      "title": "Database & Caching",
+      "icon": "Database",
+      "skills": [
+        "PostgreSQL",
+        "Redis",
+        "Database Management",
+        "Database Operations"
+      ]
+    },
+    {
+      "id": "devops",
+      "title": "Cloud & DevOps",
+      "icon": "Cloud",
+      "skills": ["AWS", "Docker", "CI/CD", "Git", "Version Control"]
+    },
+    {
+      "id": "security",
+      "title": "Security & Authentication",
+      "icon": "ShieldCheck",
+      "skills": [
+        "JWT",
+        "OAuth 2.0",
+        "Multi-Factor Authentication (MFA)",
+        "Single Sign-On (SSO)",
+        "Social Login",
+        "Authentication & Authorization"
+      ]
+    },
+    {
+      "id": "payments",
+      "title": "Payments & Integrations",
+      "icon": "Wallet",
+      "skills": [
+        "MoonPay",
+        "Fireblocks",
+        "Crypto Payment Integration",
+        "Wallet Integration",
+        "Payment Gateway Integration",
+        "Transaction Workflows"
+      ]
+    },
+    {
+      "id": "gaming",
+      "title": "iGaming & Game Development",
+      "icon": "Gamepad2",
+      "skills": [
+        "Provably Fair Games",
+        "Casino Integration",
+        "Sportsbook Integration",
+        "Slot Games",
+        "Game Logic",
+        "Interactive Gameplay",
+        "Leaderboard Systems",
+        "Player Ranking Systems",
+        "Bonus & Rewards",
+        "Gamification",
+        "Crypto-Futures-Based Incentives",
+        "B2B & B2C Solutions",
+        "Third-Party Game Integration"
+      ]
+    },
+    {
+      "id": "ecommerce",
+      "title": "eCommerce Engineering",
+      "icon": "ShoppingCart",
+      "skills": [
+        "Product Catalogue Management",
+        "Checkout Microservices",
+        "Product Listing Systems",
+        "Payment Processing"
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI & Emerging Technologies",
+      "icon": "BrainCircuit",
+      "skills": ["Artificial Intelligence (AI)", "Model Context Protocol (MCP)"]
+    },
+    {
+      "id": "engineering",
+      "title": "Software Engineering",
+      "icon": "Code2",
+      "skills": [
+        "Performance Optimization",
+        "Scalable Application Development",
+        "API Optimization",
+        "Cross-Functional Collaboration",
+        "Client Engagement",
+        "MERN Stack"
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "value": "4+",
+      "label": "Years of Experience"
+    },
+    {
+      "value": "6+",
+      "label": "Provably Fair Games"
+    },
+    {
+      "value": "5+",
+      "label": "Authentication Mechanisms"
+    },
+    {
+      "value": "3",
+      "label": "Featured Commercial Projects"
+    },
+    {
+      "value": "2",
+      "label": "Crypto Payment Providers"
+    },
+    {
+      "value": "2",
+      "label": "Major Industry Domains"
+    }
+  ]
+}
